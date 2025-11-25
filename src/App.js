@@ -1,8 +1,6 @@
 // import logo from './logo.svg';
 import './App.css';
 import Demo from './componants/demo';
-// import SimpleCalculator from './componants/calc';
-// import Calculator from './componants/calculator';
 import Home from './componants/home';
 import Log from './componants/log';
 // import LoginUser from './componants/login';
@@ -10,12 +8,10 @@ import Log from './componants/log';
 function App() {
   return (
     <>
-      <Home />
+      {/* <Home /> */}
       <Demo />
-      <Log/>
+      {/* <Log/> */}
     </>
-    // <Calculator/>
-    // <SimpleCalculator/>
     // <LoginUser />
   );
 }
